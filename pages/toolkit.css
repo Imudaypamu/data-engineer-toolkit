@@ -1,0 +1,54 @@
+body { background: var(--plane); }
+.shell { display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
+.side { background: var(--surface); border-right: 1px solid var(--border); padding: 14px 10px; position: sticky; top: 0; height: 100vh; overflow: auto; }
+.brand { display: flex; gap: 10px; align-items: center; padding: 4px 8px 14px; }
+.brand .logo { width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(135deg, #0e3d7e, #00b894); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 13px; }
+.brand b { display: block; font-size: 14px; }
+.nav { display: flex; flex-direction: column; gap: 2px; }
+.nav button { all: unset; display: flex; gap: 10px; align-items: center; padding: 8px 10px; border-radius: 8px; cursor: pointer; color: var(--ink-2); font-weight: 550; }
+.nav button .ic { width: 22px; text-align: center; font-size: 15px; }
+.nav button:hover { background: var(--surface-2); color: var(--ink); }
+.nav button.active { background: var(--accent-soft); color: var(--accent); }
+.nav button:focus-visible { outline: 2px solid var(--accent); }
+.main { padding: 22px 28px 40px; max-width: 1100px; width: 100%; }
+.main h2 { font-size: 20px; }
+.main .lead { color: var(--ink-2); margin: 4px 0 14px; }
+textarea.io { width: 100%; min-height: 120px; font-family: var(--mono); font-size: 12.5px; resize: vertical; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+.out { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 0; overflow: hidden; margin-top: 12px; }
+.out .head { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-bottom: 1px solid var(--border); background: var(--surface-2); font-weight: 600; }
+.out .head .sp { flex: 1; }
+.out pre { margin: 0; padding: 12px; font-family: var(--mono); font-size: 12.5px; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 520px; overflow: auto; }
+.rows { display: flex; flex-direction: column; }
+.rows .r { display: grid; grid-template-columns: 190px 1fr auto; gap: 10px; align-items: center; padding: 7px 12px; border-bottom: 1px solid var(--border); }
+.rows .r:last-child { border-bottom: 0; }
+.rows .k { color: var(--ink-2); font-size: 12px; }
+.rows .v { font-family: var(--mono); font-size: 12.5px; overflow-wrap: anywhere; }
+.chip { display: inline-flex; gap: 6px; align-items: center; padding: 5px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 600; cursor: pointer; border: 0; font: inherit; font-size: 12px; }
+.examples { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.examples button { all: unset; cursor: pointer; font-family: var(--mono); font-size: 11.5px; padding: 3px 8px; border-radius: 6px; background: var(--surface-2); color: var(--ink-2); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.examples button:hover { color: var(--accent); }
+.err { color: var(--critical-ink); background: rgba(220, 60, 61, .08); padding: 10px 12px; border-radius: 8px; margin-top: 10px; font-family: var(--mono); font-size: 12.5px; }
+.desc { font-size: 17px; font-weight: 650; margin-top: 14px; }
+.cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.form { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.form label { display: flex; flex-direction: column; gap: 3px; font-size: 11.5px; color: var(--ink-2); }
+.big { font-size: 22px; font-weight: 700; font-family: var(--mono); margin-top: 10px; overflow-wrap: anywhere; }
+.badge2 { display: inline-block; border-radius: 6px; padding: 1px 6px; font-size: 11px; font-weight: 700; }
+.badge2.ok { background: rgba(10, 172, 35, .12); color: var(--good-ink); }
+.badge2.bad { background: rgba(220, 60, 61, .12); color: var(--critical-ink); }
+.top-popup { display: none; }
+/* popup mode */
+body.popup { width: 480px; min-height: 560px; overflow-x: hidden; }
+body.popup .shell { display: block; min-height: 0; }
+body.popup .side { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--border); padding: 8px; }
+body.popup .brand { padding: 2px 4px 8px; }
+body.popup .nav { flex-direction: row; flex-wrap: wrap; gap: 4px; }
+body.popup .nav button { padding: 4px 8px; font-size: 12px; gap: 4px; }
+body.popup .nav button .ic { width: auto; font-size: 13px; }
+body.popup .main { padding: 12px; }
+body.popup .main h2 { font-size: 15px; }
+body.popup .main .lead { display: none; }
+body.popup .rows .r { grid-template-columns: 110px 1fr auto; padding: 6px 8px; }
+body.popup .cols2 { grid-template-columns: 1fr; }
+body.popup .out pre { max-height: 260px; }
