@@ -2,6 +2,8 @@
 
 > The small conversions a data engineer does twenty times a day, in one toolbar popup. Works offline.
 
+© 2026 Imudaypamu · Source: [github.com/Imudaypamu/data-engineer-toolkit](https://github.com/Imudaypamu/data-engineer-toolkit)
+
 **Data Engineer Toolkit** is a Microsoft Edge and Google Chrome extension. It covers ARN and S3 path conversion, cron and EventBridge schedules, epoch timestamps, JWT / Base64 / gzip decoding, JSON ↔ CSV, PySpark schema generation, SQL formatting, and Spark / Glue sizing. Click the toolbar icon (or press **Alt+Shift+D**). You can also select text on any page, right-click and choose **Open in Data Engineer Toolkit**: the right tool is picked automatically.
 
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-1757ac) ![Edge](https://img.shields.io/badge/Edge-supported-0078d7) ![Chrome](https://img.shields.io/badge/Chrome-supported-4285f4) ![Offline](https://img.shields.io/badge/works-offline-00b894)
@@ -76,5 +78,5 @@ Workflow: `feature/*` → `develop` → `release` → `main` (tagged `vX.Y.Z`).
 
 ## License
 
-[MIT](LICENSE) © Imudaypamu
+[MIT](LICENSE) · © 2026 Imudaypamu · Source: [github.com/Imudaypamu/data-engineer-toolkit](https://github.com/Imudaypamu/data-engineer-toolkit)
 <!-- common:end -->
